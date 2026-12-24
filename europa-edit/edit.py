@@ -114,7 +114,7 @@ def frame(n):
     b=n/BF; x=[q for q in S if q['b']<=b+1e-6][-1]; t=(b-x['b'])*BF/FPS; u=(b-x['b'])/x['d']; k=id(x)
     if x.get('stars'): f=star(n,t)
     elif x.get('film'):
-        fr=filmframes(); j=min(len(fr)-1,int(u*len(fr))); im=cv2.imread('dl/film/fr/'+fr[j]); z=1+.08*u; M=np.array([[z,0,W/2*(1-z)],[0,z,H/2*(1-z)+2*np.sin(n*1.7)]]); f=cv2.warpAffine(im,M,(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
+        fr=filmframes(); j=min(len(fr)-1,int(u*len(fr))); im=cv2.imread('dl/film/fr/'+fr[j]); z=1.01+.10*u+.03*np.exp(-(u*9%1)*4); M=np.array([[z,0,W/2*(1-z)],[0,z,H/2*(1-z)+2*np.sin(n*1.7)]]); f=cv2.warpAffine(im,M,(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
     else:
         if k not in _c: _c.clear(); _c[k]=canvas(x)
         m=x['m'][0]; px,py=540,960

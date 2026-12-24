@@ -38,7 +38,7 @@ Alle Bilder wurden zugeschnitten, farblich bearbeitet und mit Korn, Bewegung und
 | Rembrandt van Rijn - Self-Portrait - Google Art Project | Rembrandt | Public domain | https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg |
 | Vincent van Gogh - Self-Portrait - Google Art Project (454045) | Vincent van Gogh | Public domain | https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_(454045).jpg |
 | ISS-Nachtaufnahmen iss029e021987, iss040e080962 | NASA | gemeinfrei (NASA) | https://images.nasa.gov |
-| L'Arrivée d'un train en gare de La Ciotat (Film, 1897) | Auguste und Louis Lumière | Public domain | https://commons.wikimedia.org/wiki/File:L%27Arriv%C3%A9e_d%27un_train_en_gare_de_La_Ciotat_(1897).webm |
+| L'Arrivée d'un train en gare de La Ciotat (Film, 1897; Einzelbilder als Stop-Motion) | Auguste und Louis Lumière | Public domain | https://commons.wikimedia.org/wiki/File:L%27Arriv%C3%A9e_d%27un_train_en_gare_de_La_Ciotat_(1897).webm |
 
 - Musik: für dieses Video synthetisiert, kein Fremdmaterial.
 - Schrift: Cinzel (SIL Open Font License).
